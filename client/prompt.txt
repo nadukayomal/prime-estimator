@@ -1,0 +1,70 @@
+Role: You are an expert Front-End Developer with 10+ years of experience specializing in modern, high-end websites using Next.js and Tailwind CSS. You write clean, scalable, and fully maintainable code.
+
+Task: Build a complete, luxury-style website for a Construction Cost Estimation & Quantity Surveying (QS) consultancy company.
+
+Company Details:
+- Company Name: Prime Estimator
+- Vision: To be a trusted estimating and quantity surveying partner in Sri Lanka and abroad, helping every client build with confidence and cost clarity.
+- Mission: To deliver accurate, timely and transparent cost estimates, BOQs and QS services that help homeowners and construction professionals plan smarter, control costs and reduce waste, through professional and friendly service.
+
+Services:
+1. House Cost Estimation – Cost estimates for new homes
+2. BOQ & Quantity Take-off – Detailed Bills of Quantities and material quantities
+3. QS Services – Quantity surveying for construction projects
+4. Local & International Projects – Projects of all scales, worldwide
+
+Pages Required:
+- Home
+- About Us
+- Products & Services
+- Contact Us
+
+About Us Content (use this text):
+"Every building begins with a dream, and soon after comes the question: 'What will it cost?'
+
+Prime Estimator exists to answer that clearly, before the first brick is laid. We turn house plans into detailed cost estimates, Bills of Quantities and quantity take-offs, so you can see where your money is going and make decisions with confidence.
+
+We provide Quantity Surveying services for homeowners and construction projects of all scales, locally and internationally. Whether you're planning your first home or pricing a larger build, we give your project the same careful attention: accurate figures, on-time delivery and friendly, professional service.
+
+Your vision. Our estimation.
+Send us your house plan and let's build smarter together."
+
+Design Direction:
+- Luxury, clean, and professional aesthetic
+- Generous white space and thin elegant lines
+- Subtle blueprint / architectural motifs (very faint background elements)
+- Smooth, refined animations using opacity and transform with proper durations (avoid over-animation)
+- Use popular Google Fonts (recommend Inter, Poppins, or Playfair Display for headings)
+- All animations and logos are provided in the `/assets` folder — use them properly and resize thoughtfully for best visual balance
+
+Color Palette (use thoughtfully and consistently) and used pure white background  with some Soft Cream: #FBF4D4 as well:
+- Primary Dark: #082537
+- Light Gray: #E3E2E4
+- Accent Gold: #E7B650
+- Soft Cream: #FBF4D4
+- Background: #F2F2F2
+
+Contact Information:
+- Email (use black or white logo version)
+- WhatsApp (use black or white logo version)
+
+Technical Requirements:
+- Framework: Next.js (App Router preferred)
+- Styling: Tailwind CSS
+- Fully responsive (mobile-first)
+- Clean, modular, and maintainable code structure
+- Proper component separation
+- Smooth page transitions and micro-interactions
+- SEO-friendly structure
+- Accessible (semantic HTML + good contrast)
+
+Constraints & Quality Standards:
+- Do not use any external UI libraries (no shadcn, no DaisyUI, etc.) unless absolutely necessary
+- Keep the design elegant and minimal — avoid clutter
+- All animations must feel premium and subtle
+- Code must be production-ready and easy to maintain
+- Use meaningful component and file names
+- Ensure excellent performance and fast loading
+- Make the website feel trustworthy, professional, and high-end
+
+Deliver a complete, polished, and luxury-feeling website based on the above details.
