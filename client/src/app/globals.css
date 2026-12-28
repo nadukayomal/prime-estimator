@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: #082537;
+    background-color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Subtle architectural blueprint grid background */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(8, 37, 55, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 37, 55, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(231, 182, 80, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(231, 182, 80, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Refined entrance & micro-interaction animations (opacity + transform only) */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animate-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animate-delay-300 {
+  animation-delay: 300ms;
+}
+
+/* Prime Logo SVG animations */
+.prime-anim {
+  animation: 5s ease-out infinite both;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.prime-roof {
+  stroke-dasharray: 240;
+  animation-name: prime-draw;
+}
+.prime-bar {
+  animation-name: prime-rise;
+  transform-origin: bottom;
+}
+.prime-p {
+  animation-name: prime-slide;
+}
+.prime-win {
+  animation-name: prime-pop;
+}
+.prime-t1 {
+  animation-name: prime-slide;
+}
+.prime-t2 {
+  animation-name: prime-slide;
+  animation-delay: 0.2s;
+}
+.prime-tag {
+  animation-name: prime-fade;
+}
+
+@keyframes prime-draw {
+  0% { stroke-dashoffset: 240; }
+  20%, 100% { stroke-dashoffset: 0; }
+}
+@keyframes prime-rise {
+  0%, 10% { transform: scaleY(0); }
+  30%, 100% { transform: scaleY(1); }
+}
+@keyframes prime-slide {
+  0%, 18% { opacity: 0; transform: translateX(-24px); }
+  38%, 92% { opacity: 1; transform: none; }
+  100% { opacity: 0; }
+}
+@keyframes prime-pop {
+  0%, 32% { transform: scale(0); }
+  42% { transform: scale(1.35); }
+  48%, 100% { transform: scale(1); }
+}
+@keyframes prime-fade {
+  0%, 42% { opacity: 0; }
+  56%, 92% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Prime Floorplan SVG animations */
+.fp-path {
+  stroke-dasharray: 100 101;
+  animation: 40s linear infinite both;
+}
+.fp-g0 path { animation-name: fp-d0; }
+.fp-g1 path { animation-name: fp-d1; }
+.fp-g2 path { animation-name: fp-d2; }
+.fp-g3 path { animation-name: fp-d3; }
+.fp-g4 path { animation-name: fp-d4; }
+.fp-g5 path { animation-name: fp-d5; }
+.fp-all { animation: fp-o 40s linear infinite both; }
+.fp-t { animation: fp-t 40s linear infinite both; }
+
+@keyframes fp-d0 { 0%, 1% { stroke-dashoffset: 101; } 14%, 100% { stroke-dashoffset: 0; } }
+@keyframes fp-d1 { 0%, 10% { stroke-dashoffset: 101; } 30%, 100% { stroke-dashoffset: 0; } }
+@keyframes fp-d2 { 0%, 26% { stroke-dashoffset: 101; } 44%, 100% { stroke-dashoffset: 0; } }
+@keyframes fp-d3 { 0%, 42% { stroke-dashoffset: 101; } 58%, 100% { stroke-dashoffset: 0; } }
+@keyframes fp-d4 { 0%, 55% { stroke-dashoffset: 101; } 76%, 100% { stroke-dashoffset: 0; } }
+@keyframes fp-d5 { 0%, 72% { stroke-dashoffset: 101; } 86%, 100% { stroke-dashoffset: 0; } }
+@keyframes fp-o { 0%, 95% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes fp-t { 0%, 78% { opacity: 0; } 88%, 100% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .prime-anim,
+  .fp-path,
+  .fp-all,
+  .fp-t {
+    animation: none !important;
+  }
+}
